@@ -1,6 +1,6 @@
 const images = [
-    "assets/images/profile-1.jpeg",
-    "assets/images/profile-2.jpeg"
+    "profile-1.jpeg",
+    "profile-2.jpeg"
 ];
 
 let currentImage = 0;
